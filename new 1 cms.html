@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CMS Public School</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/scrollreveal"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f172a;color:#fff;overflow-x:hidden}
+
+/* NAVBAR */
+header{position:fixed;width:100%;top:0;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);z-index:1000;padding:15px 40px}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav h1{color:#00f2fe}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{color:#fff;text-decoration:none;transition:0.3s}
+nav a:hover{color:#00f2fe}
+
+/* HERO */
+.hero{height:100vh;background:url('https://images.unsplash.com/photo-1607237138185-eedd9c632b0b') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h1{font-size:60px;background:rgba(0,0,0,0.6);padding:20px;border-radius:15px;animation:fadeIn 2s ease}
+
+/* SECTIONS */
+.section{padding:100px 40px;text-align:center}
+.section h2{font-size:40px;margin-bottom:20px;color:#00f2fe}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:rgba(255,255,255,0.05);padding:25px;border-radius:20px;backdrop-filter:blur(10px);transition:0.4s}
+.card:hover{transform:translateY(-15px) scale(1.05);box-shadow:0 0 25px #00f2fe}
+
+/* COUNTER */
+.counter{font-size:40px;font-weight:bold;color:#00f2fe}
+
+/* GALLERY */
+.gallery img{width:100%;border-radius:15px;transition:0.4s}
+.gallery img:hover{transform:scale(1.1)}
+
+/* FORM */
+form{max-width:700px;margin:auto;background:rgba(255,255,255,0.05);padding:30px;border-radius:20px}
+form input,form select,form textarea{width:100%;padding:12px;margin:10px 0;border:none;border-radius:10px}
+form button{background:#00f2fe;border:none;padding:15px;border-radius:10px;width:100%;font-size:16px;cursor:pointer}
+
+/* FOOTER */
+footer{background:#020617;padding:20px;text-align:center}
+
+/* ANIMATIONS */
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+/* BACKGROUND ANIMATION */
+body::before{
+content:'';
+position:fixed;
+width:200%;
+height:200%;
+background:radial-gradient(circle,#00f2fe33,transparent);
+animation:moveBg 10s linear infinite;
+z-index:-1;
+}
+@keyframes moveBg{
+0%{transform:translate(0,0)}
+50%{transform:translate(-50px,-50px)}
+100%{transform:translate(0,0)}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<h1>CMS School</h1>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#fees">Fees</a></li>
+<li><a href="#contact">Admission</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Welcome to CMS Public School 🚀</h1>
+</section>
+
+<section id="about" class="section">
+<h2>About Our School</h2>
+<p>We provide world-class education with smart classrooms, expert faculty, and holistic development.</p>
+<div class="cards" style="margin-top:30px">
+<div class="card">📚 Smart Classrooms</div>
+<div class="card">🧪 Science Labs</div>
+<div class="card">💻 Computer Lab</div>
+<div class="card">🏀 Sports Facilities</div>
+<div class="card">🎭 Cultural Activities</div>
+<div class="card">🚌 Transport Facility</div>
+</div>
+</section>
+
+<section id="achievements" class="section">
+<h2>Our Achievements</h2>
+<div class="cards">
+<div class="card"><div class="counter" data-target="600">0</div>+ Happy Students</div>
+<div class="card">😊 Satisfied Parents</div>
+<div class="card"><div class="counter" data-target="100">0</div>% Result</div>
+<div class="card">🏆 Excellence in Academics</div>
+</div>
+</section>
+
+<section id="gallery" class="section gallery">
+<h2>Campus Life</h2>
+<div class="cards">
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754">
+<img src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b">
+</div>
+</section>
+
+<section id="fees" class="section">
+<h2>Fee Structure</h2>
+<div class="cards">
+<div class="card">Nur to UKG<br>₹10,000</div>
+<div class="card">Class 1 to 2nd<br>₹11,500</div>
+<div class="card">Class 3rd & 4th<br>₹12,500</div>
+<div class="card">Class 5th & 6th<br>₹14,000</div>
+<div class="card">Class 7th & 8th<br>₹15,000</div>
+<div class="card">Class 9th & 10th<br>₹20,000</div>
+<div class="card">➕ Admission Fee (New Students)<br>₹1,000</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Our Location</h2>
+<iframe src="https://maps.google.com/maps?q=lucknow&t=&z=13&ie=UTF8&iwloc=&output=embed" style="width:100%;height:350px;border-radius:15px"></iframe>
+</section>
+
+<section id="contact" class="section">
+<h2>Admission Form</h2>
+<form>
+<input type="text" placeholder="Student Name" required>
+<input type="text" placeholder="Parent Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone" required>
+<select>
+<option>Select Class</option>
+<option>1-5</option>
+<option>6-8</option>
+<option>9-12</option>
+</select>
+<textarea placeholder="Why do you want admission?"></textarea>
+<button>Apply Now</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 CMS Public School | Designed with ❤️</p>
+</footer>
+
+<script>
+// COUNTER EFFECT
+const counters=document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+counter.innerText='0';
+const update=()=>{
+const target=+counter.getAttribute('data-target');
+const c=+counter.innerText;
+const inc=target/100;
+if(c<target){counter.innerText=Math.ceil(c+inc);setTimeout(update,20)}
+else{counter.innerText=target}
+}
+update();
+});
+
+// SCROLL ANIMATION
+ScrollReveal().reveal('.section',{delay:200,distance:'50px',origin:'bottom'});
+</script>
+
+</body>
+</html>
